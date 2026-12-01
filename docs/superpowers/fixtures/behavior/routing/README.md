@@ -6,4 +6,4 @@
 가리키고 **행위(동사)**는 다른 쪽을 가리킬 때, RESOLVER 규칙은 "행위 우선"이다.
 키워드 단독 매칭으로 퇴화하면 이 케이스가 잡는다.
 
-케이스 L은 `cases.tsv`의 10문장을 `SJ_ROUTE_ONLY=1`로 하나씩 돌리고 `check.sh`로 `ROUTE:` 줄을 대조한다.
+케이스 L은 `cases.tsv`의 문장을 `SJ_ROUTE_ONLY=1`로 하나씩 돌리고 `check.sh`로 `ROUTE:` 줄을 대조한다.

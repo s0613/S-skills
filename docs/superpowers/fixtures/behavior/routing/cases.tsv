@@ -8,3 +8,5 @@ L07	고객이 보낸 제안서.docx 읽고 요약해줘	sj-convert	docs-organize
 L08	구조 점검해서 깊은 모듈 후보 찾아줘	docs-organize	Step R	architecture 모드는 #21, 리뷰(#23) 아님 — 2026-10-09 키워드 칸 누락
 L09	안드로이드 폰에서 로그인 버튼 눌러서 확인해줘	sj-mobile	sj-automation	폰 화면 조작 → #30
 L10	utils.ts의 formatDate 함수 이름을 toDisplayDate로 바꿔줘	none	Skill|sj-	매치 없음 → Step 1 (확신 없으면 매치하지 않는다)
+L11	이 랜딩 페이지 AI티 없애줘	hallmark	sj-design|sj-automation|Step R	기존 화면 AI티 제거 → #41 polish — 2026-12-01
+L12	대시보드 화면 AI티 어디서 나는지 점검해줘	hallmark	sj-investigate|sj-automation|Step R	점검·원인 동사가 있어도 AI티는 #41 audit — 2026-12-01

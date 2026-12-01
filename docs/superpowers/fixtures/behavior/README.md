@@ -236,7 +236,7 @@ grep -q '요구사항' "$C/spec.md" || echo "FAIL: 변환물이 원본 내용이
 이 스킬의 유일한 불변식이고, 그것이 없으면 스킬은 "느려지는 Read 툴"이 된다.
 빈 `spec.md`를 성공으로 세지 않는 것(`-s`)도 함께 고정한다 — 스캔 PDF의 전형적 증상이다.
 
-## 케이스 L — 라우팅 회귀 10문장 (sj-company, 라우팅만)
+## 케이스 L — 라우팅 회귀 문장 (sj-company, 라우팅만)
 
 - 픽스처: `routing/` — 문장·기대·금지는 [`routing/cases.tsv`](routing/cases.tsv), 단언은 [`routing/check.sh`](routing/check.sh)
 - 실행: 문장마다 **새 서브에이전트 하나**로 `SJ_ROUTE_ONLY=1`, `SJ_OUTPUT_FILE="$T/routing/out-{id}.txt"`를 주고
