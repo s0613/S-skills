@@ -110,8 +110,8 @@
     {
       "name": "sj-cso",
       "path": "skills/sj-cso/SKILL.md",
-      "version": "3.0.0",
-      "description": "CSO 보안 감사 전문가. [security-audit](https://github.com/cloudflare/security-audit-skill)(Cloudflare, MIT)",
+      "version": "3.1.0",
+      "description": "CSO 보안 전문가. 두 모드 — (1) defensive(기본): [security-audit](https://github.com/cloudflare/security-audit-skill)(Cloudflare, MIT)",
       "triggers": [
         "/sj-cso",
         "/cso"
