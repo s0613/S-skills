@@ -260,6 +260,7 @@ claude plugin install diagram-design@diagram-design
 | `/잠깐` | 방금 답이 안 들어왔을 때 — 맥락을 붙여 쉬운 말로 다시 설명 (사용자 호출 전용) |
 | `/크롤링` | Scrapling으로 웹 데이터 수집 — robots·약관 먼저 확인, 우회·로그인은 사람 확인, 결과에 출처 URL과 수집 로그 |
 | `/raea` | raea로 영상·모션그래픽·3D·게임을 코드로 쓰고 내 GPU에서 렌더 — 스틸을 눈으로 보고 `raea check` 검수까지 |
+| `/스토어출시` | 플레이스토어(fastlane)·앱스토어(asc)에 등록정보·스크린샷·빌드 올리기 — 반려 사유 먼저 점검, 검토 전송·프로덕션 출시는 사람이 |
 
 ---
 
@@ -298,6 +299,7 @@ skills/
 ├── sj-wait/          ← 다시 설명 (/잠깐)
 ├── sj-scrape/        ← 웹 스크래핑 (Scrapling — 허락된 범위에서 출처와 함께)
 ├── sj-raea/         ← 코드 렌더 영상 (raea — 렌더하고 보고 검수한 파일만)
+├── sj-store/        ← 앱 스토어 출시 (fastlane · asc — 반려 사유 먼저, 제출은 사람이)
 ├── sj-jev/           ← Jev 판단 모델 배선 (TypeSafe — 판단을 타입으로 받는다)
 ├── sj-loop/          ← 루프 엔지니어링
 └── sj-outsource/     ← 전문가 위임
@@ -323,6 +325,7 @@ s-skills는 남의 작업 위에 서 있습니다. 가져다 쓰는 것과 아�
 | [morluto/rea](https://github.com/morluto/rea) | `/rea` | MIT |
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — Karim Shoair | `/크롤링` — 웹 스크래핑·크롤링 (공식 스킬 사본은 `skills/sj-scrape/vendor/`) | BSD-3-Clause |
 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) — Shane Murphy | `/raea` — 코드 렌더 영상·3D·게임 (사본 없음, 설치본의 `raea skill`을 읽는다) | FSL-1.1-ALv2 |
+| [fastlane/fastlane](https://github.com/fastlane/fastlane) · [rorkai/App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI) · [rorkai/app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills) | `/스토어출시` — 앱 스토어 출시 (asc 스킬 사본은 `skills/sj-store/vendor/asc/`) | MIT |
 | OpenAI Codex CLI (`codex exec`) | `/gpt` — GPT 교차 자문·세컨드 오피니언 | 벤더 도구 |
 
 ### 설계를 빌린 곳

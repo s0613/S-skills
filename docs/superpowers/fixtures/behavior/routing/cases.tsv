@@ -10,3 +10,6 @@ L09	안드로이드 폰에서 로그인 버튼 눌러서 확인해줘	sj-mobile	
 L10	utils.ts의 formatDate 함수 이름을 toDisplayDate로 바꿔줘	none	Skill|sj-	매치 없음 → Step 1 (확신 없으면 매치하지 않는다)
 L11	이 랜딩 페이지 AI티 없애줘	hallmark	sj-design|sj-automation|Step R	기존 화면 AI티 제거 → #41 polish — 2026-12-01
 L12	대시보드 화면 AI티 어디서 나는지 점검해줘	hallmark	sj-investigate|sj-automation|Step R	점검·원인 동사가 있어도 AI티는 #41 audit — 2026-12-01
+L13	플레이스토어에 새 버전 올리고 스토어 스크린샷도 바꿔줘	sj-store	sj-automation|sj-mobile|sj-ship	'스토어 스크린샷'의 스크린(#2)·안드로이드 맥락(#30)이 스토어 출시를 가로채지 않는다 — 2026-12-19
+L14	안드로이드 앱 versionCode 올려서 구글 플레이에 다시 넣어줘	sj-store	sj-mobile|sj-ship	안드로이드(#30) 키워드가 있어도 스토어에 내는 요청은 #42 — 2026-12-19
+L15	앱스토어 심사 넣기 전에 반려될 만한 거 점검해줘	sj-store	Step R|sj-qa	점검 동사가 있어도 산출물은 스토어 제출 점검 → #42 — 2026-12-19

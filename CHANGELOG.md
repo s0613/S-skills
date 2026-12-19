@@ -6,6 +6,11 @@
 
 ## [Unreleased]
 
+## [4.24.0] - 2026-12-19
+
+### Added
+- **`sj-store` 스킬** (`/스토어출시`, `/앱출시`, `/store`) — 모바일 앱 스토어 출시. Google Play 는 [fastlane](https://github.com/fastlane/fastlane)(MIT) `supply`, App Store 는 [rorkai/App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI)(asc, MIT). 2026-12-19 GitHub 별 기준 fastlane 42.6k · asc 8.6k 로 이 분야에서 가장 검증된 둘을 골랐다(Apple·Google 공식 출시용 MCP·스킬은 없다). 업스트림 [app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills) 중 7개(cli-usage · release-flow · submission-health · metadata-sync · localize-metadata · whats-new-writer · screenshot-resize)를 `vendor/asc/*/UPSTREAM-SKILL.md` 로 두고(중첩 로드 방지, `UPSTREAM_COMMIT`), supply 옵션·폴더 규칙은 fastlane 2.243.0 소스에서 `references/play-fastlane.md` 로 옮겼다. 절차: 현재 상태 읽기(마지막 빌드 번호 · 관리형 게시 · D-U-N-S 주소) → 반려 사유 9항목(심사용 로그인 · 계정 삭제 · 데이터 보안 · 콘텐츠 등급 · 건강 효능 문구 · AI 애셋 · 스크린샷 · asc validate · 빌드 번호) → 검토 전송 없이 저장(supply 기본값 `production`·`completed`·즉시 검토 전송을 항상 덮어씀, asc 는 `--dry-run` 후 `--confirm`) → 검토 전송 · 프로덕션 · 결제 · 약관 · D-U-N-S 「확인」 · 삭제는 사람 게이트. 키 발급은 sj-wizard 로 넘긴다. RESOLVER #42 — #2·#10·#23·#30 이 스토어 키워드 동시 감지 시 넘겨준다. FEATURE-MAP F42, external-tools 행.
+
 ## [4.22.0] - 2026-11-10
 
 ### Added
